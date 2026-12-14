@@ -19,12 +19,7 @@ while(i<n)
     }
     i++;
 }
-if(n%2==0)
-{
 
-    flog=false;
-
-}
 if(flog){
     cout<<"the number is prime"<<endl;
 }else{
